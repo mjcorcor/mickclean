@@ -25,6 +25,7 @@ lipo -create "$OUT/MickClean-arm64" "$OUT/MickClean-x86_64" -output "$APP/Conten
 rm "$OUT"/MickClean-arm64 "$OUT"/MickClean-x86_64
 
 cp Resources/Info.plist "$APP/Contents/Info.plist"
+plutil -lint "$APP/Contents/Info.plist"
 cp Resources/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
 printf 'APPL????' > "$APP/Contents/PkgInfo"
 
